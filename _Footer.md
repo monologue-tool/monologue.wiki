@@ -1,0 +1,1 @@
+Please feel free to contribute to Monologue by creating pull requests, enhancing the Wiki, or giving us feedback ❤️. We welcome any and all contributions!
